@@ -1,5 +1,3 @@
-#AutoX Wiki & Documentation
-
 ##Quick Information
 
 AutoX is intended to be a hands free bash shell. By hands free I mean not a bunch of opening-editing-backup-saving cycles, just declare aliases and they stay, functions can be declared to (with 'func' command). For the most stable version use the MASTER branch, but for the latest semi-stable features (meaning not fully tested with all environments) use the DEV branch. You are also welcome to fork, make changes, and request them to be merged back in since this is an open project.
